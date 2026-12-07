@@ -9,33 +9,33 @@ Give each Buddy a role and work together in rooms with shared tasks, files, and 
 
 <p align="center">
   <a href="https://myebstudios.github.io/gerer-build-studio-site/">Official website</a> ·
-  <a href="https://github.com/myebstudios/gbs-releases/releases">Releases and downloads</a>
+  <a href="https://github.com/thegerer-labs/gbs-releases/releases">Releases and downloads</a>
 </p>
 
 ## Download the alpha
 
-The current prerelease is **v0.1.22 (Internal alpha · 2026-12-02)** for **Apple silicon Macs**. Open the release for the DMG installer, ARM64 ZIP archive, and `SHA256SUMS-0.1.22.txt`.
+The current prerelease is **v0.1.23 (Internal alpha · 2026-12-07)** for **Apple silicon Macs**. Open the release for the DMG installer, ARM64 ZIP archive, and `SHA256SUMS-0.1.23.txt`.
 
-**[View the v0.1.22 release →](https://github.com/myebstudios/gbs-releases/releases/tag/v0.1.22)**
+**[View the v0.1.23 release →](https://github.com/thegerer-labs/gbs-releases/releases/tag/v0.1.23)**
 
-**Windows x64** testers stay on **[v0.1.21](https://github.com/myebstudios/gbs-releases/releases/tag/v0.1.21)**. v0.1.22 has no Windows installer.
+**Windows x64** testers stay on **[v0.1.21](https://github.com/thegerer-labs/gbs-releases/releases/tag/v0.1.21)**. v0.1.23 has no Windows installer.
 
 > [!IMPORTANT]
-> The Apple silicon alpha build is development-signed and unnotarized. macOS Gatekeeper may block it on other Macs.
+> This `v0.1.23` Apple silicon installer is signed with an Apple Development certificate and is **not notarized**, so macOS Gatekeeper may block first launch on other Macs. Drag **Gérer Build Studio** into **Applications** (choose **Replace** if updating) and, if prompted, allow it via **System Settings → Privacy & Security → Open Anyway** (or right-click the app and choose **Open**).
 
-## What’s new in v0.1.22
+## What’s new in v0.1.23
 
-- **Permission modes:** Choose **Ask me**, **Trusted** or **Away** from the chip in any chat or room header. Spending and deleting still ask first unless you allow them. Manage everything you've always allowed in **Settings → Permissions**.
-- **Shorter approval cards:** One plain sentence with **Allow**, **Deny** and **Always allow** for this chat, this room or everywhere, plus **Undo** for five seconds.
-- **Questions and choices from Buddies:** Buddies can ask a short form or show options to pick from, including audio, video and images. Use **Skip** or **None of these** to move on.
-- **Thinking selector:** Pick **Quick**, **Balanced**, **Thorough**, **Extra thorough** or **Maximum** next to the model picker. You only see the levels the chosen model supports.
-- **On-device voice input:** Click the microphone and talk. Speech is transcribed on your computer after a one-time download (about 75 MB for the default **Fast** model).
+- **Preview tabs & new-tab home:** Persistent multi-tab Preview with a cleaner 2-row toolbar, browsable `#` project-tree address dropdown, draggable start-page pins (plus right-click pin/unpin), animated pixel-art Buddy vignettes on empty tabs, designed loading/error/empty states, and a redesigned Share modal with a live capture thumbnail and searchable Buddies & Rooms picker.
+- **Preview comments & Buddy viewer control:** Leave inline text, box/area, pin, and timestamped audio/video comments across documents, PDFs, images, code, and HTML; multi-select **Send to Buddy** handoff with compact comment, file, and project pills; Buddies can read, add, and resolve comments and drive Preview viewers directly.
+- **Local Read-Aloud (Kokoro TTS):** Click **Read aloud** on any Buddy reply for on-device Kokoro TTS in a dedicated Web Worker, with 10 US/UK voices under **Buddy Settings → Voice & Read Aloud**, a floating bottom-right mini-player, and a cancellable one-time ~80 MB voice model download banner.
+- **UI/UX polish & reliability:** Shared Button/Dialog/EmptyState primitives, unified pill buttons, WCAG light-mode and warning contrast fixes, unified in-app update surface pointed to `thegerer-labs/gbs-releases`, image pinch-zoom, preserved chat scroll & unsent drafts across switches and dock/undock, persistent ElevenLabs sign-in, Room Goals enabled by default, and lower idle CPU.
+- **Known notes:** Newly registered projects appear immediately in the Preview `#` address dropdown, and appear in the new-tab **Quick picks** section after restarting Studio. Local Read Aloud needs an internet connection for the one-time ~80 MB Kokoro voice model download.
 
-See the release notes for the full list of changes and fixes.
+See the [v0.1.23 release notes](https://github.com/thegerer-labs/gbs-releases/releases/tag/v0.1.23) for full details and SHA-256 checksums.
 
 ## Updating Studio
 
-- **On 0.1.17 or earlier?** Install `v0.1.22` (Apple silicon Mac) manually once to switch to the public update feed.
+- **On 0.1.17 or earlier?** Install `v0.1.23` (Apple silicon Mac) manually once to switch to the public update feed.
 - **On 0.1.18 or 0.1.19?** Open **Settings → About & Updates → Check now**. Update checks work without a GitHub login; Studio detects the new version and opens the DMG link in your browser for manual installation.
 - **On 0.1.20 or later?** Studio downloads new installers for your platform directly inside the app. On a Mac, open the downloaded installer and replace Studio in Applications to finish updating.
 
